@@ -14,10 +14,10 @@
     "about": {
         "title": "Om",
         "legal": "Juridisk information",
-        "legal_notice": "Denna sida är publicerad på en personlig, icke-vinstdrivande grund. Den är hostad av IONOS, en tysk internetleverantör: IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Germany. Searloc är inte knuten till searXNG eller IONOS.",
+        "legal_notice": "Denna sida är publicerad på en personlig, icke-vinstdrivande grund. Den är hostad av Scaleway, en fransk internetleverantör: Scaleway SAS, 8 rue de la Ville l'Évêque, 75008 Paris, Frankrike. Searloc är inte knuten till searXNG eller Scaleway.",
         "privacy": "Integritetspolicy",
         "text": "Searloc är en snabb, lokal slumpgenerator för searXNG-instanser och för !!external bang-användare.",
-        "privacy_text": "Searloc samlar inte in någon personlig data. Sökförfrågningar behandlas lokalt i din webbläsare och skickas inte till någon server. Instanserna/sidorna som du ansluter till via Searloc kan samla in personlig data. Var god konsultera respektive integritetspolicy för mer information. Vi använder localStorage för att lagra valda instanser, inställningar och cachea bangs, men ingen personlig data samlas in eller delas. Vår hosting-leverantör, IONOS, kan samla in anonym användardata i linje med deras integritetspolicy (https://www.ionos.fr/terms-gtc/terms-privacy/). Genom att använda Searloc godkänner du dessa villkor."
+        "privacy_text": "Searloc samlar inte in någon personlig data. Sökförfrågningar behandlas lokalt i din webbläsare och skickas inte till någon server. Instanserna/sidorna som du ansluter till via Searloc kan samla in personlig data. Var god konsultera respektive integritetspolicy för mer information. Vi använder localStorage för att lagra valda instanser, inställningar och cachea bangs, men ingen personlig data samlas in eller delas. Vår hosting-leverantör, Scaleway, kan samla in anonym användardata i linje med deras integritetspolicy (https://www.scaleway.com/en/privacy-policy/). Genom att använda Searloc godkänner du dessa villkor."
     },
     "settings": {
         "title": "Inställningar",

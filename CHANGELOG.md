@@ -1,3 +1,11 @@
+## 0.3.3 (2026-12-11)
+
+### Fix
+
+- **docker**: remove GitHub Actions, add hardened multi-stage Dockerfile
+- **security**: fix nginx header inheritance, pin Hugo, bump nginx base image
+- **about**: change hoster from IONOS to Scaleway in en/fr/sv locales
+
 ## 0.3.2 (2026-02-28)
 
 ### Fix

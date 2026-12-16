@@ -14,7 +14,7 @@
     "about": {
         "title": "Om",
         "legal": "Juridisk information",
-        "legal_notice": "Denna sida publiceras av en anonym författare, på personlig och ideell grund. Den är hostad i Frankrike av Scaleway, en fransk värdleverantör: Scaleway SAS, 8 rue de la Ville l'Évêque, 75008 Paris, Frankrike. Denna webbplats lyder under fransk lag. Searloc är inte ansluten till searXNG eller Scaleway.",
+        "legal_notice": "Denna sida publiceras av en anonym författare, på personlig och ideell grund, i enlighet med artikel 6 i fransk lag nr 2004-575 av den 21 juni 2004 om förtroende för den digitala ekonomin (LCEN). Den är hostad i Frankrike av Scaleway, en fransk värdleverantör: Scaleway SAS, 8 rue de la Ville l'Évêque, 75008 Paris, Frankrike. Denna webbplats lyder under fransk lag. Searloc är inte ansluten till searXNG eller Scaleway.",
         "privacy": "Integritetspolicy",
         "text": "Searloc är en snabb, lokal slumpgenerator för searXNG-instanser och för !!external bang-användare.",
         "privacy_text": "Searloc samlar inte in någon personlig data. Sökförfrågningar behandlas lokalt i din webbläsare och skickas inte till någon server. Instanserna/sidorna som du ansluter till via Searloc kan samla in personlig data. Var god konsultera respektive integritetspolicy för mer information. Vi använder localStorage för att lagra valda instanser, inställningar och cachea bangs, men ingen personlig data samlas in eller delas. Vår hosting-leverantör, Scaleway, kan samla in anonym användardata i linje med deras integritetspolicy (https://www.scaleway.com/en/privacy-policy/). Genom att använda Searloc godkänner du dessa villkor."

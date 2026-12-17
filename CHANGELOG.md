@@ -1,3 +1,14 @@
+## 0.3.4 (2026-12-17)
+
+### Feat
+
+- **ci**: add GitHub Actions autorelease on new tags
+
+### Fix
+
+- **legal**: state anonymous author, hosting in France by Scaleway, French law (fr/en/sv)
+- **legal**: add LCEN law reference (loi n° 2004-575, art. 6) in fr/en/sv
+
 ## 0.3.3 (2026-12-11)
 
 ### Fix

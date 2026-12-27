@@ -1,3 +1,14 @@
+## 0.3.5 (2026-12-27)
+
+### Build
+
+- **deps**: update Node.js and nginx base images
+- **deps**: update application, build, and development dependencies
+
+### Ci
+
+- **ci**: add Dependabot configuration and update GitHub Actions
+
 ## 0.3.4 (2026-12-17)
 
 ### Feat
